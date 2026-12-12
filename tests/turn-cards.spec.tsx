@@ -193,6 +193,10 @@ describe('client registration', () => {
   })
 })
 
+beforeAll(() => {
+  ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
+})
+
 describe('turn cards view', () => {
   /**
    * Render the entry once.
@@ -227,9 +231,6 @@ describe('turn cards view', () => {
 })
 
 describe('turn tail beside an opened fold', () => {
-  beforeAll(() => {
-    ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
-  })
   afterEach(() => {
     vi.unstubAllGlobals()
     vi.restoreAllMocks()

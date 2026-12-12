@@ -4,7 +4,7 @@ import ts from 'typescript'
 import { defineConfig } from 'vitest/config'
 
 const hostRoot = resolve(process.env.DSH_HOST_SOURCE ?? '../deepseek-harness')
-const hostPrimitives = resolve(hostRoot, 'packages/client/ui-primitives/src')
+const hostPrimitives = resolve(hostRoot, 'packages/client/ui-primitives/src/client')
 const disclosureRow = resolve(hostPrimitives, 'DisclosureRow.tsx')
 const primitivesFacade = '\0dsh-test-primitives'
 const hostConfig = resolve(hostRoot, 'tsconfig.base.json')

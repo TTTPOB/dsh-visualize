@@ -209,6 +209,9 @@ describe.skipIf(!hasHostSource)('turn cards in the DSH source Conversation engin
   }
 
   const cases = [
+    ['a failed PTC update leaves the last successful native version visible', (h: ReturnType<typeof history>) => {
+      h.native('original'); h.nextStep(); h.ptc('root', [{ title: 'failed', failed: true }])
+    }, ['original']],
     ['native create and two updates', (h: ReturnType<typeof history>) => {
       h.native('A1'); h.nextStep(); h.native('A2'); h.nextStep(); h.native('A3')
     }, ['A3']],

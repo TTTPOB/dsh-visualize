@@ -33,7 +33,7 @@ dsh plugin --profile web add @nagi-ovo/dsh-visualize
 
 也可以从 GitHub 安装：`dsh plugin --profile web add github:Nagi-ovo/dsh-visualize`。可以运行 `dsh --profile web --dump-config` 确认插件已经进入最终配置。需要修改源码时，克隆仓库并在仓库目录运行 `dsh plugin --profile web add .`；构建产物已经提交，不需要额外构建。使用社区 [plugin-registry](https://github.com/dsh-external/plugin-registry) 的用户也可以从「设置 → 插件」安装。
 
-兼容 DSH 0.1.1-rc.2 到 0.2.2-rc.3。
+以上 npm 与 GitHub 命令安装上游版。此分支的 `0.1.11-fork1` 面向 DSH `0.3.0-rc.1` 和 React 19；使用此分支的构建包才能获得下述 PTC 卡片处理。
 
 ## 怎么用
 
