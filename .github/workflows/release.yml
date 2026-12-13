@@ -62,5 +62,6 @@ jobs:
           GH_REPO: ${{ github.repository }}
           RELEASE_TAG: ${{ github.ref_name }}
         run: |
-          gh release create "$RELEASE_TAG" release-assets/*.tgz --verify-tag --draft --title "$RELEASE_TAG" --generate-notes
+          (cd release-assets && sha256sum *.tgz > SHA256SUMS)
+          gh release create "$RELEASE_TAG" release-assets/*.tgz release-assets/SHA256SUMS --verify-tag --draft --title "$RELEASE_TAG" --generate-notes
           gh release edit "$RELEASE_TAG" --draft=false
